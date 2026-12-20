@@ -1,0 +1,9 @@
+# Dépendances et build
+node_modules/
+dist/
+
+# Fichiers locaux et système
+.env
+.DS_Store
+Thumbs.db
+.vscode/
